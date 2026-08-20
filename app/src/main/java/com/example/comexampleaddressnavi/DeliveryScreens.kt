@@ -60,6 +60,9 @@ fun MenuScreen(
     onMulti: () -> Unit,
     onHistory: () -> Unit
 ) {
+    var showAbout by remember { mutableStateOf(false) }
+    if (showAbout) AboutDialog(onDismiss = { showAbout = false })
+
     Column(
         Modifier
             .fillMaxSize()
@@ -110,6 +113,9 @@ fun MenuScreen(
             checked = avoidHighways,
             onToggle = { onAvoidHighwaysChange(!avoidHighways) }
         )
+
+        Spacer(Modifier.height(20.dp))
+        AboutRow(onClick = { showAbout = true })
     }
 }
 
