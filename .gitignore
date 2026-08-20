@@ -10,14 +10,7 @@ key.properties
 
 # ---- ローカル環境（ユーザー名などが入る）----
 local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-/.idea/deploymentTargetSelector.xml
-/.idea/deviceManager.xml
+/.idea/
 
 # ---- ビルド生成物 ----
 # app/build は 181MB、app/release は 55MB あった。両方コミット対象外
