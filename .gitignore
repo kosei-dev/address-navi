@@ -1,0 +1,49 @@
+# ---- 署名鍵・秘密情報（最優先）----
+# 現状プロジェクト内に鍵は無いが、将来 signingConfig を追加したときの事故を防ぐ
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+key.properties
+*.p12
+*.pem
+
+# ---- ローカル環境（ユーザー名などが入る）----
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+
+# ---- ビルド生成物 ----
+# app/build は 181MB、app/release は 55MB あった。両方コミット対象外
+/build
+/app/build
+/app/release
+/app/debug
+.gradle
+.kotlin
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.iml
+
+# ---- 実測データ（個人情報が混ざりうる）----
+# 伝票の写真・OCRの生ログ・履歴のエクスポートはコミットしない
+slips/
+samples/slips/
+*.slip.txt
+history_export*.json
+
+# ---- 辞書のバックアップ（merge_v2.py が生成する）----
+*.tsv.gz.bak
+
+# ---- その他 ----
+.DS_Store
+*.log

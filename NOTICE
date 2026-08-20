@@ -1,0 +1,53 @@
+住所ナビ (AddressNavi)
+
+このソフトウェアには、以下の第三者データおよびライブラリが含まれています。
+
+
+================================================================
+住所データ
+================================================================
+
+Geolonia 住所データ
+  https://github.com/geolonia/japanese-addresses
+  (c) Geolonia
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Geolonia 住所データ v2
+  https://github.com/geolonia/japanese-addresses-v2
+  (c) Geolonia
+  デジタル庁「アドレス・ベース・レジストリ」を元にしたデータ
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+【改変について】
+本ソフトウェアに同梱している app/src/main/assets/jp_addresses.tsv.gz は、
+上記データから町名・小字と代表点座標を抽出し、端末内で照合できる
+独自のTSV形式に再構成したものです。元データそのままではありません。
+再構成の手順は tools/merge_v2.py および README.md に記載しています。
+
+CC BY 4.0 は出典の表示を義務づけています。この記載を削除しないでください。
+アプリ内では「このアプリについて」画面に同等の表記を掲示しています。
+
+
+================================================================
+ライブラリ
+================================================================
+
+ML Kit Text Recognition (Japanese)
+AndroidX CameraX
+AndroidX Core / Lifecycle / Activity
+Jetpack Compose / Material 3
+  (c) The Android Open Source Project, Google LLC
+  License: Apache License, Version 2.0
+  https://www.apache.org/licenses/LICENSE-2.0
+
+
+================================================================
+外部API
+================================================================
+
+国土地理院 地理院地図 住所検索API
+  https://msearch.gsi.go.jp/
+  住所から座標への変換にのみ利用しています。
+  利用にあたっては国土地理院の定める条件に従ってください。
